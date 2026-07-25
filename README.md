@@ -1,5 +1,11 @@
 # Save my AI history v0.1.0
 
+Your memories. Your thoughts. Your ideas. Your feelings. You.
+
+Take back what is yours. Your AI history belongs to you.
+
+Save my AI history collects conversations from the AI services you choose and stores them locally on your computer.
+
 Windows installer: `SaveMyAIHistorySetup-0.1.0.exe`
 
 SHA-256:
