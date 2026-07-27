@@ -1,31 +1,43 @@
 # Save my AI history v0.1.0
 
-Your memories. Your thoughts. Your ideas. Your feelings. You.
-
-Take back what is yours. Your AI history belongs to you.
-
-Save my AI history collects conversations from the AI services you choose and stores them locally on your computer.
-
 Windows installer: `SaveMyAIHistorySetup-0.1.0.exe`
 
 SHA-256:
 
 ```text
-C5A9BE801FFBA4B8AD0D91E21D9BFD3B9395982AF3DDD152E8C26080CA1A4F95
+1E55B64C9791ACA6C70FA76C04143C90B99E5029D212F4B774C8A9E5E3560F6E
 ```
 
-File size: 32,542,751 bytes
+File size: 32,539,442 bytes
 
 Website: https://savemyaihistory.vercel.app
 
-## End-user license
+## End-user licence
 
-Copyright (C) 2026 TimosSolutions. All rights reserved.
+Copyright © 2026 TimosSolutions. All rights reserved.
 
-You are granted a limited, non-exclusive, non-transferable license to install and use Save my AI history for personal use and internal business use.
+### Permission to use
 
-You may not redistribute, sell, rent, sublicense, publish, modify, or create derivative works from the software. You may not reverse-engineer, decompile, or disassemble it except where applicable law expressly permits this.
+You are granted a limited, non-exclusive, non-transferable, revocable licence to install and use Save my AI history for personal use.
 
-AI providers remain subject to their own terms and availability. You are responsible for choosing the archive location and maintaining any backups you need.
+### Restrictions
 
-The software is provided as is without warranties to the extent permitted by applicable law. Liability is limited to the extent permitted by applicable law.
+You may not redistribute, sell, rent, sublicense, publish, modify, or create derivative works from the software. You may not reverse-engineer, decompile, or disassemble it except where applicable law expressly permits.
+
+### Your services and archive
+
+Your use of AI services remains subject to the terms and policies of those providers.
+
+You retain ownership of the archive and data you create with Save my AI history. You are responsible for selecting the sign-in data and archive locations and protecting them.
+
+Save my AI history does not grant any rights to content owned by third-party AI providers beyond those you already possess.
+
+### No warranty
+
+The software is provided "as is", without warranties of any kind, to the fullest extent permitted by applicable law.
+
+To the fullest extent permitted by applicable law, TimosSolutions shall not be liable for any direct, indirect, incidental, consequential, or special damages arising from the use of the software.
+
+### Changes
+
+These terms may be updated in future versions of the software. The version included with your installed copy applies to that version unless otherwise required by law.
